@@ -36,12 +36,12 @@ print("Ciphertext:", ciphertext)
 
 ## How to Run
 
-1. Save the code in a file named `caesar_cipher.py`.
+1. Save the code in a file named `ciphertext.py`.
 2. Open a terminal or command prompt.
 3. Run the program:
 
 ```bash
-python caesar_cipher.py
+python ciphertext.py
 ```
 
 4. Enter the text and shift value when prompted.
